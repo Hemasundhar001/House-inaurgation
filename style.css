@@ -40,3 +40,31 @@ html,body{max-width:100%;overflow-x:clip}
   .rsvp-form input,.rsvp-form select,.rsvp-form textarea{padding:10px}
 }
 @media(prefers-reduced-motion:reduce){.room-card img{transition:none}}
+/* Welcome motion and the auspicious home blessing */
+#ambience{opacity:1}
+.topbar{z-index:12}
+.curtain{cursor:pointer;touch-action:manipulation;background:radial-gradient(ellipse at center,#38211d 0,#211510 68%)}
+.welcome{animation:welcome-in 1.2s cubic-bezier(.2,.8,.2,1) both}
+.welcome .eyebrow{animation:greeting-glow 2.8s ease-in-out infinite alternate}
+.ribbon{position:relative;overflow:hidden}
+.ribbon:after{content:"";position:absolute;inset:-20% auto -20% -35%;width:25%;background:linear-gradient(90deg,transparent,#fff9,transparent);transform:skewX(-22deg);animation:ribbon-shine 3.4s ease-in-out infinite}
+#enterButton{animation:button-breathe 2.6s ease-in-out infinite}
+.puja-moment{position:relative;isolation:isolate;min-height:280px;padding:44px 18px 42px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:radial-gradient(ellipse at 50% 80%,#c5a05918,transparent 58%),var(--bg);border-bottom:1px solid var(--line)}
+.puja-moment>p:last-of-type{max-width:440px;margin:6px auto 0;color:var(--muted);font:italic 17px/1.6 var(--serif)}
+.puja-diya{position:relative;width:78px;height:58px;margin:0 auto 12px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.diya-flame{position:absolute;top:0;width:17px;height:27px;border-radius:90% 15% 80% 20%;transform:rotate(45deg);background:radial-gradient(ellipse at 68% 70%,#fff5c9 0 16%,#f8c750 34%,#ef7b36 70%,transparent 73%);filter:drop-shadow(0 0 9px #e9ad45aa);animation:flame-dance .85s ease-in-out infinite alternate}
+.diya-bowl{width:57px;height:20px;border-radius:5px 5px 28px 28px;background:linear-gradient(#e8bf67,#9f652e);box-shadow:0 5px 14px #d1953955}
+.diya-base{width:39px;height:4px;margin-top:3px;border-radius:50%;background:var(--gold)}
+.puja-rangoli{position:absolute;left:50%;top:53px;width:180px;height:180px;transform:translateX(-50%);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);border-radius:50%;display:grid;place-items:center;color:color-mix(in srgb,var(--gold) 45%,transparent);font-size:112px;z-index:-1;animation:rangoli-turn 44s linear infinite}
+.puja-petal{position:absolute;color:#c85b4c;opacity:0;animation:petal-float 6s ease-in-out infinite}
+.petal-one{left:20%;top:30%;animation-delay:.2s}.petal-two{right:22%;top:20%;animation-delay:2.2s}.petal-three{left:34%;bottom:18%;animation-delay:4s}
+@keyframes welcome-in{from{opacity:0;transform:translateY(22px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes greeting-glow{from{text-shadow:0 0 0 #e5c15800}to{text-shadow:0 0 15px #e5c158aa}}
+@keyframes ribbon-shine{0%,28%{left:-35%}62%,100%{left:125%}}
+@keyframes button-breathe{0%,100%{box-shadow:0 0 0 0 #e5c15800}50%{box-shadow:0 0 0 7px #e5c15826}}
+@keyframes flame-dance{from{transform:translateX(-2px) rotate(39deg) scale(.94)}to{transform:translateX(2px) rotate(51deg) scale(1.06)}}
+@keyframes rangoli-turn{to{rotate:1turn}}
+@keyframes petal-float{0%,100%{opacity:0;transform:translateY(8px) rotate(-12deg)}30%,70%{opacity:.65}50%{transform:translateY(-15px) rotate(16deg)}}
+@media(max-width:760px){.topbar nav{position:fixed;left:0;right:0;top:auto;bottom:0;display:flex;justify-content:space-around;align-items:center;z-index:13;background:var(--nav-bg);border-top:1px solid var(--line);padding:10px 5px calc(10px + env(safe-area-inset-bottom));min-height:48px;gap:3px;font-size:9px}.topbar{display:flex;flex-wrap:nowrap}.topbar>.brand{flex:0 0 auto}.controls{flex:0 0 auto}.puja-moment{min-height:248px;padding:34px 17px}.puja-rangoli{top:42px;width:160px;height:160px;font-size:98px}}
+@media(max-width:360px){.topbar nav{font-size:8px}.topbar{padding-inline:9px}.brand-name{font-size:30px}.icon-button{width:31px;height:31px}.hero .eyebrow{font-size:9px;letter-spacing:.15em}.puja-moment>p:last-of-type{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.welcome,#enterButton,.welcome .eyebrow,.ribbon:after,.diya-flame,.puja-rangoli,.puja-petal{animation:none!important}}
