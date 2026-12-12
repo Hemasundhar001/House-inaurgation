@@ -30,7 +30,7 @@
     </div>
   </div>
   <header class="topbar">
-    <a class="brand" href="#home" aria-label="Alyana family home"><span class="brand-name">Alyana</span><span class="brand-flourish" aria-hidden="true">✦</span></a>
+    <a class="brand" href="#home" aria-label="Alyana family home"><span class="brand-emblem" aria-hidden="true">A</span><span class="brand-lockup"><span class="brand-name">Alyana</span><small>FAMILY HOME</small></span></a>
     <nav aria-label="Main navigation">
       <a href="#tour">Our Home</a><a href="#family">Family</a><a href="#celebrate">Celebration</a><a href="#blessings">Blessings</a>
     </nav>
@@ -39,10 +39,11 @@
   <main>
     <section class="hero" id="home">
       <!-- Upload your pictures to media/home-day.jpg and media/home-night.jpg. -->
-      <img class="hero-image" id="heroImage" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=2200&amp;q=90" alt="A welcoming modern home at night">
+      <img class="hero-image" id="heroImage" alt="A welcoming modern home at night">
       <div class="hero-shade"></div><div class="hero-content reveal">
-        <span class="eyebrow">With grateful hearts, we invite you</span>
-        <h1>A home filled<br>with <em>love &amp; light</em></h1>
+        <div class="hero-ornament" aria-hidden="true"><span>ॐ</span><i>✦</i><span>ॐ</span></div>
+        <span class="hero-kicker">Griha Pravesh · A blessed beginning</span>
+        <h1>A sacred new<br><em>beginning</em></h1>
         <p class="hero-family">The Alyana Family Home</p>
         <p>Alyana Gyanu Kumar, Alyana Bhagyashree &amp; Alyana Purvika</p>
         <div class="hero-date">Thursday, February 11, 2027 <span>·</span> Time to be announced</div>
@@ -73,8 +74,8 @@
       <div class="section-head reveal"><span class="eyebrow">A dream, made home</span><h2>Then <em>vs. now</em></h2><p>Drag the handle to see how far we've come.</p></div>
       <div class="compare reveal" id="compare">
         <!-- Upload before.jpg and after.jpg to media/. -->
-        <img class="compare-after" src="media/after.jpg" alt="The completed home">
-        <div class="compare-before" id="beforeClip"><img src="media/before.jpg" alt="The home before construction"></div>
+        <img class="compare-after" src="media/after.jpg" alt="The completed home" loading="lazy">
+        <div class="compare-before" id="beforeClip"><img src="media/before.jpg" alt="The home before construction" loading="lazy"></div>
         <span class="compare-label before-label">Then</span><span class="compare-label after-label">Now</span>
         <input type="range" min="0" max="100" value="50" aria-label="Compare home before and after"><div class="compare-handle" aria-hidden="true">↔</div>
       </div>
@@ -82,9 +83,9 @@
     <section class="family section" id="family"><div class="section-head reveal"><span class="eyebrow">The people behind the home</span><h2>Our <em>family wall</em></h2></div>
       <div class="family-layout"><div class="family-grid reveal">
         <!-- Upload your family portrait and candid pictures to media/. -->
-        <figure class="polaroid main-photo"><img src="media/family-main.jpg" alt="Alyana family portrait"><figcaption>Our favourite people</figcaption></figure>
-        <figure class="polaroid tilt"><img src="media/family-candid-1.jpg" alt="Alyana family sharing a happy moment"><figcaption>Little joys</figcaption></figure>
-        <figure class="polaroid"><img src="media/family-candid-2.jpg" alt="A new beginning"><figcaption>New beginnings</figcaption></figure>
+        <figure class="polaroid main-photo"><img src="media/family-main.jpg" alt="Alyana family portrait" loading="lazy"><figcaption>Our favourite people</figcaption></figure>
+        <figure class="polaroid tilt"><img src="media/family-candid-1.jpg" alt="Alyana family sharing a happy moment" loading="lazy"><figcaption>Little joys</figcaption></figure>
+        <figure class="polaroid"><img src="media/family-candid-2.jpg" alt="A new beginning" loading="lazy"><figcaption>New beginnings</figcaption></figure>
       </div><blockquote class="family-note reveal"><span class="quote-mark">“</span><p>A house becomes a home when it is filled with the laughter and blessings of the people we love. We can't wait to share ours with you.</p><cite>— Alyana family</cite></blockquote></div>
     </section>
     <section class="celebrate section" id="celebrate"><div class="section-head reveal"><span class="eyebrow">Save the date</span><h2>Join us for the <em>celebration</em></h2></div>
@@ -101,7 +102,7 @@
       <form id="rsvpForm" class="rsvp-form"><label>Your name<input name="name" required placeholder="Full name"></label><label>Will you attend?<select name="attendance"><option>Attending</option><option>Not attending</option></select></label><label>Number of guests<input name="guests" type="number" min="1" max="30" value="1" required></label><label>A note for the hosts <span class="optional">(optional)</span><textarea name="note" rows="2" placeholder="A little message…"></textarea></label><button class="button gold" type="submit">RSVP on WhatsApp <span>↗</span></button></form>
     </section>
   </main>
-  <footer><a class="brand" href="#home" aria-label="Alyana family home"><span class="brand-name">Alyana</span><span class="brand-flourish" aria-hidden="true">✦</span></a><p>Made with love for a home full of love.</p><a href="#home">Back to top ↑</a></footer>
+  <footer><a class="brand" href="#home" aria-label="Alyana family home"><span class="brand-emblem" aria-hidden="true">A</span><span class="brand-lockup"><span class="brand-name">Alyana</span><small>FAMILY HOME</small></span></a><p>Made with love for a home full of love.</p><a href="#home">Back to top ↑</a></footer>
   <!-- Optional: add assets/music.mp3 and keep muted until the visitor taps the music button. -->
   <audio id="music" src="assets/music.mp3" loop preload="none"></audio>
   <script src="script.js"></script>
