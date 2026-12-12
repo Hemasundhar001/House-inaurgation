@@ -1,0 +1,1 @@
+﻿Upload and name your photos as follows. Home: home-day.jpg, home-night.jpg. Comparison: before.jpg, after.jpg. Family: family-main.jpg, family-candid-1.jpg, family-candid-2.jpg. Rooms in media/rooms: front.jpg, night.jpg, living.jpg, pooja.jpg, guest1.jpg, guest2.jpg, kitchen.jpg, balcony.jpg. The page uses Unsplash samples if an image is not present.

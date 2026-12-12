@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdfbf7">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Playfair+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>The Alyana Family | Griha Pravesh</title>
+  <meta name="description" content="Join Alyana Gyanu Kumar, Alyana Bhagyashree, and Alyana Purvika as they celebrate their new home on February 11, 2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Alyana Family | Griha Pravesh">
+  <meta property="og:description" content="Join Alyana Gyanu Kumar, Alyana Bhagyashree, and Alyana Purvika as they celebrate their new home on February 11, 2027.">
+  <!-- Replace with an absolute, publicly accessible image URL for WhatsApp link previews. -->
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="ambience" aria-hidden="true"></canvas>
+  <div class="curtain" id="curtain" role="dialog" aria-label="Welcome">
+    <div class="curtain-panel panel-left"></div><div class="curtain-panel panel-right"></div>
+    <div class="welcome">
+      <span class="eyebrow">A new beginning</span>
+      <h1>Welcome to<br><em>The Alyana Family Home</em></h1>
+      <div class="ribbon" aria-hidden="true"><span>✦</span></div>
+      <button class="button gold" id="enterButton">Tap to Cut the Ribbon &amp; Enter</button>
+      <p>With love, Alyana Gyanu Kumar, Alyana Bhagyashree &amp; Alyana Purvika</p>
+    </div>
+  </div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Alyana family home"><span class="brand-name">Alyana</span><span class="brand-flourish" aria-hidden="true">✦</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#tour">Our Home</a><a href="#family">Family</a><a href="#celebrate">Celebration</a><a href="#blessings">Blessings</a>
+    </nav>
+    <div class="controls"><button class="icon-button" id="themeToggle" aria-label="Switch to night view">☾</button><button class="icon-button" id="musicToggle" aria-label="Play background music" title="Music is muted until tapped">♪</button></div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <!-- Upload your pictures to media/home-day.jpg and media/home-night.jpg. -->
+      <img class="hero-image" id="heroImage" src="media/home-day.jpg" alt="A welcoming modern home">
+      <div class="hero-shade"></div><div class="hero-content reveal">
+        <span class="eyebrow">With grateful hearts, we invite you</span>
+        <h1>A home filled<br>with <em>love &amp; light</em></h1>
+        <p class="hero-family">The Alyana Family Home</p>
+        <p>Alyana Gyanu Kumar, Alyana Bhagyashree &amp; Alyana Purvika</p>
+        <div class="hero-date">Thursday, February 11, 2027 <span>·</span> Time to be announced</div>
+        <a class="button" href="#celebrate">Celebrate with us <span>↗</span></a>
+      </div><a class="scroll-cue" href="#welcome-note">Scroll to discover <span>↓</span></a>
+    </section>
+    <section class="countdown-section" aria-label="Countdown to the celebration">
+      <p class="eyebrow">The day is drawing near</p><div class="countdown" id="countdown"></div>
+    </section>
+    <section class="intro section" id="welcome-note">
+      <div class="intro-mark">ॐ</div><div class="reveal"><span class="eyebrow">A little note from us</span><h2>Every home has a story.<br><em>Ours begins with you.</em></h2>
+      <p>Our doors are opening to a new chapter, and it would mean the world to have you with us. Please join our family for a day of prayers, good food, and the beginning of many beautiful memories.</p><p class="signature">With love, <span>Alyana Gyanu Kumar, Alyana Bhagyashree &amp; Alyana Purvika</span></p></div>
+    </section>
+    <section class="section tour" id="tour">
+      <div class="section-head reveal"><span class="eyebrow">Come on in</span><h2>A glimpse of <em>home</em></h2><p>Every corner holds a little piece of our heart.</p></div>
+      <div class="filters" role="group" aria-label="Filter room photos">
+        <button class="filter active" data-filter="all">All</button><button class="filter" data-filter="exterior">Exterior &amp; Night View</button><button class="filter" data-filter="living">Living &amp; Pooja Room</button><button class="filter" data-filter="guest">Extra &amp; Guest Rooms</button><button class="filter" data-filter="kitchen">Kitchen &amp; Balcony</button>
+      </div><div class="gallery" id="gallery"></div>
+    </section>
+    <section class="before-after section">
+      <div class="section-head reveal"><span class="eyebrow">A dream, made home</span><h2>Then <em>vs. now</em></h2><p>Drag the handle to see how far we've come.</p></div>
+      <div class="compare reveal" id="compare">
+        <!-- Upload before.jpg and after.jpg to media/. -->
+        <img class="compare-after" src="media/after.jpg" alt="The completed home">
+        <div class="compare-before" id="beforeClip"><img src="media/before.jpg" alt="The home before construction"></div>
+        <span class="compare-label before-label">Then</span><span class="compare-label after-label">Now</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare home before and after"><div class="compare-handle" aria-hidden="true">↔</div>
+      </div>
+    </section>
+    <section class="family section" id="family"><div class="section-head reveal"><span class="eyebrow">The people behind the home</span><h2>Our <em>family wall</em></h2></div>
+      <div class="family-layout"><div class="family-grid reveal">
+        <!-- Upload your family portrait and candid pictures to media/. -->
+        <figure class="polaroid main-photo"><img src="media/family-main.jpg" alt="Alyana family portrait"><figcaption>Our favourite people</figcaption></figure>
+        <figure class="polaroid tilt"><img src="media/family-candid-1.jpg" alt="Alyana family sharing a happy moment"><figcaption>Little joys</figcaption></figure>
+        <figure class="polaroid"><img src="media/family-candid-2.jpg" alt="A new beginning"><figcaption>New beginnings</figcaption></figure>
+      </div><blockquote class="family-note reveal"><span class="quote-mark">“</span><p>A house becomes a home when it is filled with the laughter and blessings of the people we love. We can't wait to share ours with you.</p><cite>— Alyana family</cite></blockquote></div>
+    </section>
+    <section class="celebrate section" id="celebrate"><div class="section-head reveal"><span class="eyebrow">Save the date</span><h2>Join us for the <em>celebration</em></h2></div>
+      <div class="event-layout"><div class="event-info reveal">
+        <div class="event-date"><span>February</span><strong>11</strong><span>Thursday · 2027</span></div>
+        <div class="timeline"><div class="timeline-item"><span>Time TBA</span><div><h3>Griha Pravesh Pooja</h3><p>Prayers and blessings for the new home</p></div></div><div class="timeline-item"><span>Time TBA</span><div><h3>Family Celebration</h3><p>More event details coming soon</p></div></div></div>
+        <button class="button" id="calendarButton">Add to Calendar <span>＋</span></button>
+      </div><div class="map-card reveal"><iframe id="mapFrame" title="Map to the Alyana family home" src="https://www.google.com/maps?q=Q3CQ%2BWCF&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map-caption"><div><span class="eyebrow">Find your way</span><h3>The Alyana Family Home</h3><p>Exact address will be added from your Google Maps link</p></div><a class="text-link" id="directionsLink" target="_blank" rel="noopener" href="https://maps.google.com/?q=Q3CQ%2BWCF">Get directions ↗</a></div></div></div>
+    </section>
+    <section class="blessings section" id="blessings"><div class="section-head reveal"><span class="eyebrow">Leave a little love</span><h2>Our blessings <em>wall</em></h2><p>Your kind words will stay with us long after the celebration.</p></div>
+      <form class="blessing-form" id="blessingForm"><label>Your name<input name="name" required maxlength="50" placeholder="e.g. Ananya & family"></label><label>Your blessing<textarea name="message" required maxlength="240" placeholder="Write a warm wish for our new home…"></textarea></label><button class="button" type="submit">Leave a blessing <span>♡</span></button></form><div class="blessing-wall" id="blessingWall" aria-live="polite"></div>
+    </section>
+    <section class="rsvp section" id="rsvp"><div class="rsvp-copy"><span class="eyebrow">We'd love to know</span><h2>Will you <em>join us?</em></h2><p>Please let us know so we can save you a seat at the table.</p></div>
+      <form id="rsvpForm" class="rsvp-form"><label>Your name<input name="name" required placeholder="Full name"></label><label>Will you attend?<select name="attendance"><option>Attending</option><option>Not attending</option></select></label><label>Number of guests<input name="guests" type="number" min="1" max="30" value="1" required></label><label>A note for the hosts <span class="optional">(optional)</span><textarea name="note" rows="2" placeholder="A little message…"></textarea></label><button class="button gold" type="submit">RSVP on WhatsApp <span>↗</span></button></form>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home" aria-label="Alyana family home"><span class="brand-name">Alyana</span><span class="brand-flourish" aria-hidden="true">✦</span></a><p>Made with love for a home full of love.</p><a href="#home">Back to top ↑</a></footer>
+  <!-- Optional: add assets/music.mp3 and keep muted until the visitor taps the music button. -->
+  <audio id="music" src="assets/music.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
