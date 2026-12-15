@@ -20,18 +20,19 @@
 </head>
 <body class="night">
   <canvas id="ambience" aria-hidden="true"></canvas>
-  <div class="curtain" id="curtain" role="dialog" aria-label="Welcome">
+  <div class="curtain" id="curtain" role="dialog" aria-label="Griha Pravesh invitation">
     <div class="curtain-panel panel-left"></div><div class="curtain-panel panel-right"></div>
+    <div class="welcome-bells" aria-hidden="true"><span>ॐ</span><i></i><span>ॐ</span></div>
     <div class="welcome">
-      <div class="welcome-portrait"><img src="media/family-main.jpg" alt="Alyana Gyanu Kumar, Alyana Bhagyashree, and Alyana Purvika"></div>
-      <div class="entrance-seal" aria-hidden="true"><span>ॐ</span></div>
-      <span class="eyebrow" id="welcomeGreeting">A new beginning</span>
-      <h1>Welcome home<br><em>a blessed beginning</em></h1>
+      <p class="invocation">॥ श्री गणेशाय नमः ॥</p>
+      <img class="welcome-ganesh" src="media/Open_Page/Ganesh1.jpg" alt="Auspicious golden illustration of Lord Ganesha">
+      <span class="eyebrow" id="welcomeGreeting">With folded hands and joyful hearts</span>
+      <h1>Shubha Griha Pravesham<br><em>A new home, blessed beginnings</em></h1>
+      <p class="welcome-invite">The Alyana family warmly invites you and your family<br>to join us as we open the doors to our new home.</p>
       <p class="entrance-date">Thursday · 11 February 2027</p>
-      <div class="ribbon" aria-hidden="true"><span>✦</span></div>
-      <button class="button gold" id="enterButton">Open our doors <span aria-hidden="true">→</span></button>
-      <p class="entrance-hint">Tap anywhere to join the celebration</p>
-      <p class="entrance-hosts">With love, Alyana Gyanu Kumar, Alyana Bhagyashree &amp; Alyana Purvika</p>
+      <p class="entrance-hosts">Alyana Gyanu Kumar · Alyana Bhagyashree · Alyana Purvika</p>
+      <button class="button gold" id="enterButton">Enter the invitation <span aria-hidden="true">⌄</span></button>
+      <p class="entrance-hint">May Lord Ganesha bless this home and all who enter</p>
     </div>
   </div>
   <header class="topbar">
@@ -39,7 +40,7 @@
     <nav aria-label="Main navigation">
       <a href="#tour">Our Home</a><a href="#family">Family</a><a href="#celebrate">Celebration</a><a href="#blessings">Blessings</a>
     </nav>
-    <div class="controls"><button class="icon-button" id="themeToggle" aria-label="Switch to day view">☀</button><button class="icon-button" id="musicToggle" aria-label="Play background music" title="Music is muted until tapped">♪</button></div>
+    <div class="controls"><button class="icon-button" id="themeToggle" aria-label="Switch to day view">☀</button></div>
   </header>
   <main>
     <section class="hero" id="home">
@@ -67,7 +68,7 @@
     </section>
     <section class="intro section" id="welcome-note">
       <div class="intro-mark">ॐ</div><div class="reveal"><span class="eyebrow">A little note from us</span><h2>Every home has a story.<br><em>Ours begins with you.</em></h2>
-      <p>Our doors are opening to a new chapter, and it would mean the world to have you with us. Please join our family for a day of prayers, good food, and the beginning of many beautiful memories.</p><p class="signature">With love, <span>Alyana Gyanu Kumar, Alyana Bhagyashree &amp; Alyana Purvika</span></p></div>
+      <p>With the blessings of Lord Ganesha, our family is beginning a new chapter. We would be honoured to have you and your family with us for prayers, warm hospitality, and the first memories in our new home.</p><p class="home-levels"><strong>Our new home</strong><span>Ground floor · First floor · Terrace</span></p><p class="signature">With love, <span>Alyana Gyanu Kumar, Alyana Bhagyashree &amp; Alyana Purvika</span></p></div>
     </section>
     <section class="section tour" id="tour">
       <div class="section-head reveal"><span class="eyebrow">Come on in</span><h2>A glimpse of <em>home</em></h2><p>Every corner holds a little piece of our heart.</p></div>
@@ -108,8 +109,6 @@
     </section>
   </main>
   <footer><a class="brand" href="#home" aria-label="Alyana family home"><span class="brand-emblem" aria-hidden="true">A</span><span class="brand-lockup"><span class="brand-name">Alyana</span><small>FAMILY HOME</small></span></a><p class="footer-quote">“May this home always be filled with prayer, laughter, and love.”</p><a href="#home">Back to top ↑</a></footer>
-  <!-- Optional: add assets/music.mp3 and keep muted until the visitor taps the music button. -->
-  <audio id="music" src="assets/music.mp3" loop preload="none"></audio>
   <script src="script.js"></script>
 </body>
 </html>

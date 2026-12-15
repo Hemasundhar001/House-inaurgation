@@ -134,3 +134,28 @@ footer{border-top:1px solid var(--line);background:var(--surface)}
 body.night .rsvp .call-link{color:#fff}
 @media(max-width:420px){.rsvp-form .call-link{grid-column:1}.rsvp-form .button{width:100%}}
 
+/* Devotional Griha Pravesh invitation cover */
+.curtain{background:#f3e8c9;color:#3e321c;padding:22px}
+.curtain-panel{background:linear-gradient(135deg,#f8efd9,#eddfb9);border-color:#b99243}
+.welcome{width:min(590px,94vw);padding:24px 38px 22px;background:linear-gradient(145deg,#fff9e9,#f4e8c8);border:1px solid #b8944d;outline:1px solid #b8944d;outline-offset:6px;box-shadow:0 16px 60px #523b1c26}
+.welcome:before,.welcome:after{content:"✿  ॐ  ✿";display:block;color:#a47c30;letter-spacing:.6em;font-size:12px}
+.welcome:before{margin-bottom:8px}.welcome:after{margin-top:12px}
+.invocation{font:600 14px var(--serif);color:#55703c;letter-spacing:.08em;margin:4px 0}
+.welcome-ganesh{width:130px;height:104px;object-fit:contain;mix-blend-mode:multiply;margin:0 auto 4px}
+.welcome .eyebrow{color:#687944;font-size:9px}
+.welcome h1{font:600 clamp(25px,5vw,36px)/1.25 var(--serif);color:#55401d;margin:12px 0}
+.welcome h1 em{font:italic 500 17px var(--serif);color:#8d6a2a}
+.welcome-invite{font:13px/1.7 var(--serif)!important;color:#65563d!important;margin:10px 0}
+.welcome .entrance-date{font:600 12px var(--sans);color:#725522;margin:10px 0 4px}
+.entrance-hosts{font:11px var(--serif);color:#65563d!important;margin:4px 0 14px}
+.welcome .button.gold{background:#87672c;border-color:#87672c;color:#fff8e7}
+.entrance-hint{font:10px var(--serif);color:#778056!important;margin:10px 0 0}
+.welcome-bells{position:absolute;z-index:3;top:0;left:0;right:0;height:92px;display:flex;justify-content:space-between;align-items:flex-start;padding:0 max(8vw,28px);pointer-events:none;color:#967535}
+.welcome-bells span{font-size:19px;border-bottom:1px solid #b8944d;padding:10px 5px 27px;position:relative}
+.welcome-bells i{height:41px;width:2px;background:#b8944d;position:relative}
+.welcome-bells i:after,.welcome-bells span:after{content:"";position:absolute;bottom:-1px;left:50%;transform:translateX(-50%);width:15px;height:16px;background:linear-gradient(90deg,#a27b31,#e2c66e,#a27b31);border-radius:2px 2px 8px 8px;box-shadow:0 2px 2px #49361355}
+.home-levels{display:flex;flex-direction:column;gap:3px;margin:20px 0;padding:14px 18px;border-left:2px solid var(--gold);background:var(--surface);color:var(--muted);font-size:12px}
+.home-levels strong{font:600 17px var(--serif);color:var(--accent)}
+@media(max-width:760px){.curtain{padding:15px}.welcome{padding:18px 22px 16px}.welcome-ganesh{width:105px;height:80px}.welcome h1{font-size:27px}.welcome-invite{font-size:12px!important}.welcome-bells{padding:0 28px}}
+@media(max-height:700px){.welcome{padding-top:12px;padding-bottom:10px}.welcome-ganesh{height:68px}.welcome h1{margin:7px 0}.welcome-invite{margin:6px 0}.welcome:before,.welcome:after{display:none}.welcome-bells{height:60px}}
+
